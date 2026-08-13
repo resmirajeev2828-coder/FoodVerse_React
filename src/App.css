@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+}
+
+h1 {
+  color: orange;
+  text-align: center;
+}
+
+p {
+  text-align: center;
+}
+
+.navbar{
+  background:#212529;
+  color:white;
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.navbar ul{
+  list-style:none;
+  display:flex;
+  gap:20px;
+  margin:0;
+  padding:0;
+}
+
+.navbar li{
+  cursor:pointer;
+}
+
+.container{
+  text-align:center;
+  margin-top:60px;
+}
+
+.navbar a{
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover{
+  color: orange;
+}
